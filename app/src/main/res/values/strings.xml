@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Qalb-ul-Quran</string>
+    <string name="brand_urdu_title">قلب القرآن</string>
+    <string name="brand_urdu_subtitle">Admin • سالار احمد</string>
+    <string name="nav_quran">Quran</string>
+    <string name="nav_tasbeeh">Tasbeeh</string>
+    <string name="nav_prayer">Prayer</string>
+    <string name="nav_profile">Profile</string>
+    <string name="bismillah_arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</string>
+    <string name="bismillah_translation">In the name of Allah, the Entirely Merciful, the Especially Merciful.</string>
+    <string name="qibla_compass_title">Qibla Compass</string>
+    <string name="prayer_times_title">Prayer Times</string>
+    <string name="global_time_title">Global Time</string>
+    <string name="tasbeeh_title">Digital Tasbeeh</string>
+    <string name="profile_title">Global Profile</string>
+    <string name="search_surahs_hint">Search Surah by name or number…</string>
+    <string name="continue_reading">Continue Reading</string>
+    <string name="reset_counter">Reset</string>
+    <string name="select_city">Select City</string>
+</resources>

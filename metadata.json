@@ -1,0 +1,6 @@
+{
+  "name": "Qalb-ul-Quran",
+  "description": "A minimalist matte-black and gold Quran reader, digital Tasbeeh counter, and astronomical Prayer Times & Qibla companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
